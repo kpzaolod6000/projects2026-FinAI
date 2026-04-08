@@ -1,0 +1,8 @@
+services:
+  app:
+    ports:
+      - "80:80"
+
+  node:
+    ports:
+      - "5173:5173"
